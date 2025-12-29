@@ -1,0 +1,30 @@
+@model IEnumerable<NexusServiceMarketingSystem.Models.RetailShop>
+@{ ViewData["Title"] = "Retail Shops"; }
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Retail Shops</h2>
+        <a asp-action="CreateRetailShop" class="btn btn-primary">Add New Shop</a>
+    </div>
+    <table class="table table-hover card">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>City</th>
+                <th>Address</th>
+                <th>Contact</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.City</td>
+                    <td>@item.Address</td>
+                    <td>@item.ContactNumber</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

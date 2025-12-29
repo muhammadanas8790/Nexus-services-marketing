@@ -1,0 +1,29 @@
+@model IEnumerable<NexusServiceMarketingSystem.Models.Connection>
+@{ ViewData["Title"] = "Connections"; }
+
+<div class="container mt-4">
+    <h2>All Connections</h2>
+    <table class="table table-striped card">
+        <thead>
+            <tr>
+                <th>Account ID</th>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Status</th>
+                <th>Due Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td><span class="badge bg-primary">@item.AccountId</span></td>
+                    <td>@item.Order?.OrderId</td>
+                    <td>@item.User?.FullName</td>
+                    <td>@item.Status</td>
+                    <td>$@item.DueAmount</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

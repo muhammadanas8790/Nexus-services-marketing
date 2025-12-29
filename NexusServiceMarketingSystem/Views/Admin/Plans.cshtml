@@ -1,0 +1,31 @@
+@model IEnumerable<NexusServiceMarketingSystem.Models.Plan>
+@{ ViewData["Title"] = "Plans"; }
+
+<div class="container mt-4">
+    <h2>Service Plans</h2>
+    <table class="table table-bordered card">
+        <thead class="bg-light">
+            <tr>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Duration</th>
+                <th>Price</th>
+                <th>Description</th>
+                <th>Speed (Mbps)</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Type</td>
+                    <td>@item.Duration</td>
+                    <td>$@item.Price</td>
+                    <td>@item.Description</td>
+                    <td>@(item.Speed > 0 ? item.Speed : "N/A")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,30 @@
+@model IEnumerable<NexusServiceMarketingSystem.Models.ApplicationUser>
+@{ ViewData["Title"] = "Employees"; }
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Employees</h2>
+        <a asp-action="CreateEmployee" class="btn btn-primary">Add New Employee</a>
+    </div>
+    <table class="table table-striped card">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Shop ID</th>
+                <th>Role</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var user in Model)
+            {
+                <tr>
+                    <td>@user.FullName</td>
+                    <td>@user.Email</td>
+                    <td>@user.RetailShopId</td>
+                    <td>Employee</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

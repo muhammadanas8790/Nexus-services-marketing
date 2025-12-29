@@ -1,0 +1,34 @@
+@{ ViewData["Title"] = "Technical Dashboard"; }
+
+<div class="container mt-4">
+    <h2 class="mb-4">Technical Dashboard</h2>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-header">Pending Feasibility Checks</div>
+                <div class="card-body">
+                    <h5 class="card-title display-4">@ViewBag.PendingOrders</h5>
+                    <a asp-action="FeasibilityCheck" class="btn btn-light btn-sm">Process Queue</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-white bg-info mb-3">
+                <div class="card-header">Ready for Installation</div>
+                <div class="card-body">
+                    <h5 class="card-title display-4">@ViewBag.FeasibleOrders</h5>
+                    <a asp-action="PendingInstallations" class="btn btn-light btn-sm">Install Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-header">Active Connections</div>
+                <div class="card-body">
+                    <h5 class="card-title display-4">View</h5>
+                     <a asp-action="Connections" class="btn btn-light btn-sm">View All</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

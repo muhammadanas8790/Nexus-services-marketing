@@ -1,0 +1,40 @@
+@model IEnumerable<NexusServiceMarketingSystem.Models.Order>
+@{ ViewData["Title"] = "Feasibility Check"; }
+
+<div class="container mt-4">
+    <h3>Feasibility Queue</h3>
+    <table class="table table-bordered bg-white">
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Type</th>
+                <th>Address</th>
+                <th>City</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.OrderId</td>
+                    <td>@item.Plan?.Name (@item.Plan?.Type)</td>
+                    <td>@item.InstallationAddress</td>
+                    <td>@item.City</td>
+                    <td>
+                        <form asp-action="UpdateFeasibility" method="post" class="d-inline">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <input type="hidden" name="isFeasible" value="true" />
+                            <button class="btn btn-success btn-sm">Mark Feasible</button>
+                        </form>
+                        <form asp-action="UpdateFeasibility" method="post" class="d-inline">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <input type="hidden" name="isFeasible" value="false" />
+                            <button class="btn btn-danger btn-sm">Not Feasible</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

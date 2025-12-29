@@ -1,0 +1,52 @@
+@model NexusServiceMarketingSystem.Models.Order
+@{ ViewData["Title"] = "New Order"; }
+
+<div class="container mt-4">
+    <h2>Create New Connection Order</h2>
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card p-4">
+                <form asp-action="CreateOrder">
+                    <h4>Customer Details</h4>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input name="customerName" class="form-control" required />
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Email</label>
+                            <input name="customerEmail" type="email" class="form-control" required />
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Phone</label>
+                        <input name="customerPhone" class="form-control" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Address</label>
+                        <textarea name="customerAddress" class="form-control" required></textarea>
+                    </div>
+
+                    <hr />
+                    <h4>Connection Details</h4>
+                    <div class="mb-3">
+                        <label asp-for="PlanId" class="form-label">Select Plan</label>
+                        <select asp-for="PlanId" asp-items="ViewBag.Plans" class="form-select" required>
+                             <option value="">-- Choose Plan --</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                         <label asp-for="City" class="form-label">Installation City</label>
+                         <input asp-for="City" class="form-control" required />
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="InstallationAddress" class="form-label">Installation Address (if different)</label>
+                        <textarea asp-for="InstallationAddress" class="form-control"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-lg">Submit Order</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

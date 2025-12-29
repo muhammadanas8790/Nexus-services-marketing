@@ -1,0 +1,36 @@
+@model IEnumerable<NexusServiceMarketingSystem.Models.Order>
+@{ ViewData["Title"] = "All Orders"; }
+
+<div class="container mt-4">
+    <h2>All Orders</h2>
+    <table class="table table-striped card">
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Date</th>
+                <th>Customer</th>
+                <th>Plan</th>
+                <th>City</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td><span class="badge bg-secondary">@item.OrderId</span></td>
+                    <td>@item.OrderDate.ToShortDateString()</td>
+                    <td>@item.User?.FullName</td>
+                    <td>@item.Plan?.Name</td>
+                    <td>@item.City</td>
+                    <td>
+                        @if(item.Status == NexusServiceMarketingSystem.Models.OrderStatus.Pending) { <span class="badge bg-warning text-dark">Pending</span> }
+                        else if(item.Status == NexusServiceMarketingSystem.Models.OrderStatus.Feasible) { <span class="badge bg-info">Feasible</span> }
+                        else if(item.Status == NexusServiceMarketingSystem.Models.OrderStatus.Connected) { <span class="badge bg-success">Connected</span> }
+                        else { <span class="badge bg-secondary">@item.Status</span> }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
