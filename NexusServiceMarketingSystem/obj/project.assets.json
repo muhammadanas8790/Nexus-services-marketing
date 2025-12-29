@@ -3635,23 +3635,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\kabeer\\.nuget\\packages\\": {},
+    "C:\\Users\\Administrator\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\kabeer\\Desktop\\epro\\nexus\\NexusServiceMarketingSystem\\NexusServiceMarketingSystem.csproj",
+      "projectUniqueName": "C:\\Users\\Administrator\\Downloads\\nexus\\NexusServiceMarketingSystem\\NexusServiceMarketingSystem.csproj",
       "projectName": "NexusServiceMarketingSystem",
-      "projectPath": "C:\\Users\\kabeer\\Desktop\\epro\\nexus\\NexusServiceMarketingSystem\\NexusServiceMarketingSystem.csproj",
-      "packagesPath": "C:\\Users\\kabeer\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\kabeer\\Desktop\\epro\\nexus\\NexusServiceMarketingSystem\\obj\\",
+      "projectPath": "C:\\Users\\Administrator\\Downloads\\nexus\\NexusServiceMarketingSystem\\NexusServiceMarketingSystem.csproj",
+      "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Administrator\\Downloads\\nexus\\NexusServiceMarketingSystem\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\kabeer\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Administrator\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -3713,7 +3713,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.201\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.402\\RuntimeIdentifierGraph.json"
       }
     }
   }
